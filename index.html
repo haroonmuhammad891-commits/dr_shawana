@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Shawana Skin Clinic - Advanced Dermatology & Aesthetic Treatments by Certified Specialist in Islamabad.">
+    <title>Dr. Shawana Skin Clinic | Premium Dermatology & Aesthetics</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar transition-all" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-text">Dr. Shawana</span>
+                <span class="logo-sub">Skin Clinic</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#results">Results</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#booking" class="btn btn-primary d-none-mobile">Book Appointment</a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About Doctor</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#results" class="mobile-link">Results</a>
+            <a href="#testimonials" class="mobile-link">Testimonials</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#booking" class="btn btn-primary mt-4">Book Appointment</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('./images/hero_pak_1_1774493655611.png')"></div>
+            <div class="hero-slide" style="background-image: url('./images/hero_pak_2_1774493682364.png')"></div>
+            <div class="hero-slide" style="background-image: url('./images/hero_pak_3_1774493708584.png')"></div>
+        </div>
+        <div class="container hero-content fade-up">
+            <span class="badge">Premium Dermatology in Islamabad</span>
+            <h1 class="hero-title">Healthy Skin Starts with <span class="text-gold">Expert Care</span></h1>
+            <p class="hero-subtitle">Advanced Dermatology & Aesthetic Treatments by Certified Specialist</p>
+            <div class="hero-actions">
+                <a href="#booking" class="btn btn-primary">Book Appointment</a>
+                <a href="https://wa.me/923000000000" target="_blank" class="btn btn-outline">
+                    <i class="ph ph-whatsapp-logo"></i> WhatsApp Now
+                </a>
+            </div>
+            
+            <div class="hero-highlights">
+                <div class="highlight-item">
+                    <i class="ph-light ph-drop"></i>
+                    <span>Acne & Scars</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="ph-light ph-sparkle"></i>
+                    <span>Skin Glow</span>
+                </div>
+                <div class="highlight-item">
+                    <i class="ph-light ph-clock-counter-clockwise"></i>
+                    <span>Anti-Aging</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Doctor Section -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-image-wrapper reveal-left">
+                <!-- Using a placeholder for the doctor's image -->
+                <img src="./images/doctor_portrait_1774489996774.png" alt="Dr. Shawana" class="about-image">
+                <div class="experience-badge">
+                    <span class="exp-number">10+</span>
+                    <span class="exp-text">Years<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-text reveal-right">
+                <h2 class="section-title">Dr. Shawana</h2>
+                <h3 class="section-subtitle">Certified Dermatologist & Cosmetologist</h3>
+                <p>With over a decade of dedicated experience, Dr. Shawana is a board-certified specialist focusing on comprehensive dermatology and aesthetic medicine.</p>
+                <p>Expert in treating complex acne, stubborn pigmentation, aging skin conditions, and performing advanced cosmetic procedures tailored to your unique skin profile.</p>
+                <ul class="about-list">
+                    <li><i class="ph-fill ph-check-circle text-gold"></i> Personalized Skin Treatments</li>
+                    <li><i class="ph-fill ph-check-circle text-gold"></i> Safe & FDA-Approved Procedures</li>
+                    <li><i class="ph-fill ph-check-circle text-gold"></i> Advanced Medical Technology</li>
+                    <li><i class="ph-fill ph-check-circle text-gold"></i> Compassionate Patient Care</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-pink">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Our Premium Services</h2>
+                <p>Comprehensive dermatological and aesthetic solutions tailored to your skin's needs.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card fade-up" style="transition-delay: 100ms;">
+                    <div class="service-icon"><i class="ph-light ph-drop"></i></div>
+                    <h3 class="service-title">Acne Treatment</h3>
+                    <p class="service-desc">Targeted medical therapy and advanced procedures for active acne and scar reduction for clear, healthy skin.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card fade-up" style="transition-delay: 200ms;">
+                    <div class="service-icon"><i class="ph-light ph-flask"></i></div>
+                    <h3 class="service-title">Chemical Peels</h3>
+                    <p class="service-desc">Customized exfoliating treatments to improve skin texture, reduce pigmentation, and reveal a radiant complexion.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card fade-up" style="transition-delay: 300ms;">
+                    <div class="service-icon"><i class="ph-light ph-sun-dim"></i></div>
+                    <h3 class="service-title">Skin Brightening</h3>
+                    <p class="service-desc">Advanced whitening protocols and IV therapies to achieve an even tone and luminous glow.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card fade-up" style="transition-delay: 400ms;">
+                    <div class="service-icon"><i class="ph-light ph-clock-counter-clockwise"></i></div>
+                    <h3 class="service-title">Anti-Aging</h3>
+                    <p class="service-desc">Botox, dermal fillers, and thread lifts to restore youthful volume and smooth out fine lines and wrinkles.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card fade-up" style="transition-delay: 500ms;">
+                    <div class="service-icon"><i class="ph-light ph-waves"></i></div>
+                    <h3 class="service-title">Hydrafacial</h3>
+                    <p class="service-desc">Deep cleansing, exfoliation, extraction, and hydration in one multi-step treatment for instant results.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card fade-up" style="transition-delay: 600ms;">
+                    <div class="service-icon"><i class="ph-light ph-pulse"></i></div>
+                    <h3 class="service-title">Laser Procedures</h3>
+                    <p class="service-desc">State-of-the-art laser treatments for hair reduction, skin resurfacing, and vein treatments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After / Results Section -->
+    <section id="results" class="results section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Real Transformations</h2>
+                <p>Witness the effectiveness of our personalized treatments.</p>
+            </div>
+            
+            <div class="results-grid">
+                <div class="result-card fade-up" style="transition-delay: 100ms;">
+                    <img src="./images/result_acne_1774490030664.png" alt="Acne Treatment Result" class="result-img">
+                    <div class="result-label">Acne Clearing</div>
+                </div>
+                <div class="result-card fade-up" style="transition-delay: 200ms;">
+                    <img src="./images/result_pigmentation_1774490045010.png" alt="Pigmentation Result" class="result-img">
+                    <div class="result-label">Pigmentation</div>
+                </div>
+                <div class="result-card fade-up" style="transition-delay: 300ms;">
+                    <img src="./images/result_anti_aging_1774490063293.png" alt="Anti aging Result" class="result-img">
+                    <div class="result-label">Skin Rejuvenation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section bg-beige">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Patient Satisfaction</h2>
+                <p>Read what our clients have to say about their experience.</p>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-up">
+                    <div class="stars">
+                        <i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i>
+                    </div>
+                    <p class="quote">"Dr. Shawana completely transformed my skin. My severe acne is gone, and my confidence is back. The clinic is incredibly professional and hygienic."</p>
+                    <div class="client-name">- Sarah M.</div>
+                </div>
+                <div class="testimonial-card fade-up" style="transition-delay: 200ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i>
+                    </div>
+                    <p class="quote">"The anti-aging treatments here are so subtle yet effective. Dr. Shawana has an amazing aesthetic eye. Highly recommend her services in Islamabad."</p>
+                    <div class="client-name">- Ayesha R.</div>
+                </div>
+                <div class="testimonial-card fade-up" style="transition-delay: 400ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i><i class="ph-fill ph-star text-gold"></i>
+                    </div>
+                    <p class="quote">"Best Hydrafacial experience ever! My skin was literally glowing for weeks. The staff is welcoming and the clinic feels very luxurious."</p>
+                    <div class="client-name">- Zainab K.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Info & Instagram -->
+    <section id="clinic" class="clinic section">
+        <div class="container clinic-grid">
+            <div class="clinic-info fade-up">
+                <h2 class="section-title">Visit Our Clinic</h2>
+                <p>Experience premium skincare in a relaxing, professional environment.</p>
+                
+                <div class="info-list mt-4">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="ph ph-map-pin"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Premium Medical Block, F-8 Markaz<br>Islamabad, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="ph ph-clock"></i></div>
+                        <div>
+                            <h4>Timings</h4>
+                            <p>Mon - Sat: 11:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="ph ph-phone"></i></div>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+92 300 1234567<br>hello@drshawanaclinic.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container fade-up" style="transition-delay: 200ms;">
+                <div class="map-placeholder">
+                    <i class="ph-light ph-map-trifold"></i>
+                    <p>F-8 Markaz, Islamabad</p>
+                    <a href="#" class="btn btn-outline mt-2">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Reels Section -->
+    <section id="reels" class="reels section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Latest Reels</h2>
+                <p>Follow <a href="https://www.instagram.com/dr_shawana" target="_blank" class="text-gold" style="font-weight:600;">@dr_shawana</a> for daily tips and transformations.</p>
+            </div>
+            
+            <div class="reels-grid">
+                <div class="reel-embed fade-up">
+                    <iframe src="https://www.instagram.com/reel/DUnpQ8LDbtS/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+                <div class="reel-embed fade-up" style="transition-delay: 100ms;">
+                    <iframe src="https://www.instagram.com/reel/DJjfVbPtudI/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+                <div class="reel-embed fade-up" style="transition-delay: 200ms;">
+                    <iframe src="https://www.instagram.com/reel/DUDbAQKjbgj/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+                <div class="reel-embed fade-up" style="transition-delay: 300ms;">
+                    <iframe src="https://www.instagram.com/reel/DWGj8JlDZ2D/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+                <div class="reel-embed fade-up" style="transition-delay: 400ms;">
+                    <iframe src="https://www.instagram.com/reel/DWCCduKjatc/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+                <div class="reel-embed fade-up" style="transition-delay: 500ms;">
+                    <iframe src="https://www.instagram.com/reel/DVr6m9XCjsb/embed/" width="100%" height="550" frameborder="0" scrolling="no" allowtransparency="true" class="insta-iframe"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking -->
+    <section id="booking" class="booking section bg-pink">
+        <div class="container container-sm">
+            <div class="booking-card fade-up">
+                <div class="text-center mb-4">
+                    <h2 class="section-title mb-2">Book Your Appointment</h2>
+                    <p>Schedule your consultation or treatment today. We will confirm your appointment shortly.</p>
+                </div>
+                
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="Jane Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="+92 3-- -------">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="treatment">Treatment Interest</label>
+                        <select id="treatment" required>
+                            <option value="">Select a treatment</option>
+                            <option value="consultation">General Consultation</option>
+                            <option value="acne">Acne Treatment</option>
+                            <option value="anti_aging">Anti-Aging / Botox / Fillers</option>
+                            <option value="hydrafacial">Hydrafacial</option>
+                            <option value="laser">Laser Procedures</option>
+                            <option value="other">Other / Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block mt-4">Confirm Appointment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">Dr. Shawana</span>
+                </a>
+                <p class="mt-2 text-sm text-gray">Premium dermatology and aesthetic services in Islamabad.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#about">About Doctor</a>
+                <a href="#services">Treatments</a>
+                <a href="#results">Results</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/dr_shawana" target="_blank"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="https://wa.me/923000000000" target="_blank"><i class="ph ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Dr. Shawana Skin Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923000000000" target="_blank" class="whatsapp-float bg-gold" aria-label="Chat on WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
